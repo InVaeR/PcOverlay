@@ -1,0 +1,43 @@
+# Visual Studio and IDE
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# .NET build output
+bin/
+obj/
+artifacts/
+TestResults/
+[Dd]ebug/
+[Rr]elease/
+
+# Test and diagnostic output
+*.coverage
+*.coveragexml
+*.trx
+
+# NuGet
+*.nupkg
+*.snupkg
+project.lock.json
+project.fragment.lock.json
+
+# Runtime logs and local configuration
+log.txt
+sensors.txt
+config.json
+
+# External tools downloaded locally
+tools/PresentMon*.exe
+
+# Archives and temporary files
+*.zip
+*.7z
+*.tmp
+*.temp
+Thumbs.db
+Desktop.ini
